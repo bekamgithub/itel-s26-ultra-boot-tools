@@ -1,5 +1,13 @@
 # itel S26 Ultra Custom Boot & Splash Tools (BENMASK)
 
+> [!CAUTION]
+> **Disclaimer & Hardware Risk Warning**
+> - **Use at your own risk:** Modifying raw device partitions (`logo_a` / `logo_b`) or system files can cause bootloops or soft-brick your device if done incorrectly.
+> - **Device-specific:** These scripts are built and tested strictly for the **itel S26 Ultra** (Unisoc T7300, `1080x2400` resolution, Android 15). Do not flash the generated `.bin` or `.zip` files onto other models without verifying partition layouts and resolution first.
+> - **Always back up first:** Always dump and keep a verified backup of your stock `logo_a` partition (`stock_logo_a.bin`) before flashing any custom splash image.
+> - **Warranty & OTA:** Unlocking the bootloader, rooting with Magisk, and modifying partitions may void your warranty and prevent official OTA updates from installing until stock images are restored.
+
+
 Python-based procedural generators for creating custom **1080x2400** startup/shutdown animations (`bootanimation.zip` / `shutdownanimation.zip`), ready-to-flash **Magisk modules**, and Unisoc `GZ\x05\x00` static bootloader splash images (`logo_a`) for the **itel S26 Ultra** (Unisoc T7300, Android 15).
 
 ## Features
