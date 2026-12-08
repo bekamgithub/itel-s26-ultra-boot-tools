@@ -1,0 +1,5 @@
+*.bin
+*.zip
+benmask_build/
+extracted_logos/
+__pycache__/
